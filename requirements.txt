@@ -1,0 +1,8 @@
+Flask
+psycopg2
+python-dotenv
+SQLAlchemy
+Flask-Login
+Flask-WTF
+Flask-Caching
+gunicorn
